@@ -1,0 +1,208 @@
+{
+  "slug": "barcelona",
+  "nombre": "Barcelona",
+  "provincia": "Barcelona",
+  "lat": 41.3881428051638,
+  "lng": 2.1680264530411044,
+  "telefono": "602365996",
+  "email": "info@justclean.es",
+  "direccion": "Rambla de Catalunya, 8, Informàtica, Eixample",
+  "codigoPostal": "08007 ",
+  "zonas": [
+    "Les Corts",
+    "Sarrià-Sant Gervasi",
+    "Eixample",
+    "Gràcia",
+    "Sant Martí",
+    "Horta-Guinardó",
+    "Nou Barris",
+    "Sants-Montjuïc",
+    "Ciutat Vella",
+    "Poblenou",
+    "Collserola",
+    "Trastámara",
+    "La Mina",
+    "Bon Pastor",
+    "Sagunt"
+  ],
+  "serviciosActivos": [
+    "eliminacion-de-malos-olores-con-ozono",
+    "desinfeccion-profesional-de-viviendas-y-locales",
+    "tratamiento-de-olores-por-tabaco-humedad-mascotas-y-orina",
+    "limpieza-y-desinfeccion-de-pisos-insalubres",
+    "desinfeccion-de-coches-furgonetas-y-flotas",
+    "desinfeccion-para-oficinas-restaurantes-y-hoteles"
+  ],
+  "seoIntro": "Limpieza con Ozono en Barcelona es la solución más eficaz para desinfección y desodorización profunda de hogares, oficinas y locales comerciales. Barcelona, ciudad cosmopolita con una población aproximada de 1.6 millones de habitantes ubicada en el Vallès Occidental, requiere soluciones avanzadas para mantener un ambiente saludable y libre de alérgenos. En JustClean, utilizamos tecnología de ozono para eliminar bacterias, virus, moho y olores persistentes, ofreciendo servicios integrales de higienización en toda la provincia de Barcelona.",
+  "metaDesc": "Limpieza con Ozono en Barcelona — Desinfección completa y eliminación de malos olores | JustClean. ¡Solicita tu presupuesto!",
+  "ciudadesSecundarias": [
+    {
+      "nombre": "L'Hospitalet de Llobregat",
+      "slug": "lhospitalet-de-llobregat",
+      "seoIntro": "Limpieza con Ozono: Desinfección y desodorización en L'Hospitalet de Llobregat, una ciudad del Baix Llobregat con más de 250.000 habitantes, es ideal para eliminar alérgenos y bacterias. Ofrecemos servicios profesionales a hogares y negocios en {ciudad}, garantizando un ambiente sano y libre de olores desagradables en {provincia}.",
+      "metaDesc": "Limpieza con Ozono: Desinfección y desodorización en L'Hospitalet — Servicios profesionales para tu hogar | JustClean",
+      "zonas": [
+        "Collblanc",
+        "La Torrassa",
+        "Bellvitge",
+        "San Joan Despí",
+        "Ciutat Meridiana",
+        "Pubilla Cases",
+        "Les Planes",
+        "Vilba Granada"
+      ],
+      "serviciosActivos": [
+        "eliminacion-de-malos-olores-con-ozono",
+        "desinfeccion-profesional-de-viviendas-y-locales",
+        "tratamiento-de-olores-por-tabaco-humedad-mascotas-y-orina",
+        "limpieza-y-desinfeccion-de-pisos-insalubres",
+        "desinfeccion-de-coches-furgonetas-y-flotas",
+        "desinfeccion-para-oficinas-restaurantes-y-hoteles"
+      ]
+    },
+    {
+      "nombre": "Esplugues de Llobregat",
+      "slug": "esplugues-de-llobregat",
+      "seoIntro": "Limpieza con Ozono: Desinfección y desodorización en Esplugues de Llobregat, situada en la comarca del Baix Llobregat, es una solución eficaz para combatir el moho y los ácaros.  JustClean proporciona servicios especializados a particulares y empresas en {ciudad}, asegurando un ambiente limpio y saludable en {provincia}.",
+      "metaDesc": "Limpieza con Ozono: Desinfección y desodorización en Esplugues — Elimina moho y ácaros | JustClean",
+      "zonas": [
+        "Centre",
+        "Nord",
+        "Sud",
+        "Ponent",
+        "Llevant",
+        "Can Felícia",
+        "La Bastide",
+        "Les Planes"
+      ],
+      "serviciosActivos": [
+        "eliminacion-de-malos-olores-con-ozono",
+        "desinfeccion-profesional-de-viviendas-y-locales",
+        "tratamiento-de-olores-por-tabaco-humedad-mascotas-y-orina",
+        "limpieza-y-desinfeccion-de-pisos-insalubres",
+        "desinfeccion-de-coches-furgonetas-y-flotas",
+        "desinfeccion-para-oficinas-restaurantes-y-hoteles"
+      ]
+    },
+    {
+      "nombre": "Cornellà de Llobregat",
+      "slug": "cornella-de-llobregat",
+      "seoIntro": "Limpieza con Ozono: Desinfección y desodorización en Cornellà de Llobregat, un municipio del Baix Llobregat con más de 85.000 habitantes, es la mejor opción para eliminar virus y bacterias.  Servicios adaptados a tus necesidades en {ciudad}, utilizando tecnología avanzada en {provincia}.",
+      "metaDesc": "Limpieza con Ozono: Desinfección y desodorización en Cornellà — Tecnología avanzada para tu salud | JustClean",
+      "zonas": [
+        "Centre",
+        "Sant Ildefons",
+        "Singuerlín",
+        "Barberà del Vallès",
+        "Can Salvatella",
+        "Les Clotes",
+        "Pla de les Gotjanes",
+        "Riera Alta"
+      ],
+      "serviciosActivos": [
+        "eliminacion-de-malos-olores-con-ozono",
+        "desinfeccion-profesional-de-viviendas-y-locales",
+        "tratamiento-de-olores-por-tabaco-humedad-mascotas-y-orina",
+        "limpieza-y-desinfeccion-de-pisos-insalubres",
+        "desinfeccion-de-coches-furgonetas-y-flotas",
+        "desinfeccion-para-oficinas-restaurantes-y-hoteles"
+      ]
+    },
+    {
+      "nombre": "Sant Adrià de Besòs",
+      "slug": "sant-adria-de-besos",
+      "seoIntro": "Limpieza con Ozono: Desinfección y desodorización en Sant Adrià de Llobregat, una ciudad cercana a Barcelona con más de 34.000 habitantes, es perfecta para eliminar malos olores persistentes.  Ofrecemos soluciones integrales para hogares y negocios en {ciudad}, garantizando la máxima higiene en {provincia}.",
+      "metaDesc": "Limpieza con Ozono: Desinfección y desodorización en Sant Adrià — Soluciones integrales para tu hogar | JustClean",
+      "zonas": [
+        "Centre",
+        "Simtat del Turonet",
+        "Les Planetes",
+        "La Defensa",
+        "Bon Pastor",
+        "Viladecans",
+        "Can Padró",
+        "Disseny"
+      ],
+      "serviciosActivos": [
+        "eliminacion-de-malos-olores-con-ozono",
+        "desinfeccion-profesional-de-viviendas-y-locales",
+        "tratamiento-de-olores-por-tabaco-humedad-mascotas-y-orina",
+        "limpieza-y-desinfeccion-de-pisos-insalubres",
+        "desinfeccion-de-coches-furgonetas-y-flotas",
+        "desinfeccion-para-oficinas-restaurantes-y-hoteles"
+      ]
+    },
+    {
+      "nombre": "Badalona",
+      "slug": "badalona",
+      "seoIntro": "Limpieza con Ozono: Desinfección y desodorización en Badalona, una ciudad costera del Vallès Oriental con más de 218.000 habitantes, es un método seguro para eliminar alérgenos y olores fuertes.  Servicios profesionales y asequibles en {ciudad}, utilizando tecnología innovadora en {provincia}.",
+      "metaDesc": "Limpieza con Ozono: Desinfección y desodorización en Badalona — Servicios profesionales y asequibles | JustClean",
+      "zonas": [
+        "Centre",
+        "Collègic",
+        "El Pedralbes",
+        "Torriu",
+        "Montcabrer",
+        "Les Roves",
+        "Morera",
+        "Fondo"
+      ],
+      "serviciosActivos": [
+        "eliminacion-de-malos-olores-con-ozono",
+        "desinfeccion-profesional-de-viviendas-y-locales",
+        "tratamiento-de-olores-por-tabaco-humedad-mascotas-y-orina",
+        "limpieza-y-desinfeccion-de-pisos-insalubres",
+        "desinfeccion-de-coches-furgonetas-y-flotas",
+        "desinfeccion-para-oficinas-restaurantes-y-hoteles"
+      ]
+    },
+    {
+      "nombre": "Sant Joan Despí",
+      "slug": "sant-joan-despi",
+      "seoIntro": "Limpieza con Ozono: Desinfección y desodorización en Sant Joan Despí, una localidad del Baix Llobregat con más de 36.000 habitantes, es la solución ideal para eliminar el polvo y los ácaros.  Servicios personalizados para particulares y empresas en {ciudad}, garantizando un ambiente limpio y saludable en {provincia}.",
+      "metaDesc": "Limpieza con Ozono: Desinfección y desodorización en Sant Joan Despí — Servicios personalizados para tu bienestar | JustClean",
+      "zonas": [
+        "Centre",
+        "Gaià",
+        "Can Papiol",
+        "Torrent de la Font",
+        "Viladonga",
+        "Feixa Boneta",
+        "Les Planetes",
+        "Estació"
+      ],
+      "serviciosActivos": [
+        "eliminacion-de-malos-olores-con-ozono",
+        "desinfeccion-profesional-de-viviendas-y-locales",
+        "tratamiento-de-olores-por-tabaco-humedad-mascotas-y-orina",
+        "limpieza-y-desinfeccion-de-pisos-insalubres",
+        "desinfeccion-de-coches-furgonetas-y-flotas",
+        "desinfeccion-para-oficinas-restaurantes-y-hoteles"
+      ]
+    },
+    {
+      "nombre": "Molins de Rei",
+      "slug": "molins-de-rei",
+      "seoIntro": "Limpieza con Ozono: Desinfección y desodorización en Molins de Rei, una población del Vallès Occidental con más de 23.000 habitantes, es un tratamiento eficaz para eliminar virus y bacterias.  Servicios especializados a precios competitivos en {ciudad}, utilizando tecnología de vanguardia en {provincia}.",
+      "metaDesc": "Limpieza con Ozono: Desinfección y desodorización en Molins de Rei — Precios competitivos y tecnología de vanguardia | JustClean",
+      "zonas": [
+        "Centre",
+        "La Fàbrica",
+        "Les Planes",
+        "Can Cabanyes",
+        "Sant Pere",
+        "Viladecans",
+        "Torrent Nou",
+        "Mas Fumet"
+      ],
+      "serviciosActivos": [
+        "eliminacion-de-malos-olores-con-ozono",
+        "desinfeccion-profesional-de-viviendas-y-locales",
+        "tratamiento-de-olores-por-tabaco-humedad-mascotas-y-orina",
+        "limpieza-y-desinfeccion-de-pisos-insalubres",
+        "desinfeccion-de-coches-furgonetas-y-flotas",
+        "desinfeccion-para-oficinas-restaurantes-y-hoteles"
+      ]
+    }
+  ]
+}
